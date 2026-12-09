@@ -14,7 +14,27 @@ gerekli_paketler <- c(
 # }
 
 invisible(lapply(gerekli_paketler, library, character.only = TRUE))
-
+library(shiny)
+library(bslib)
+library(readxl)
+library(writexl)
+library(gridExtra)
+library(grid)
+library(ggplot2)
+library(plotly)
+library(dplyr)
+library(psych)
+library(tseries)
+library(lmtest)
+library(car)
+library(sandwich)
+library(DT)
+library(officer)
+library(flextable)
+library(forecast)
+library(zoo)
+library(urca)
+library(fUnitRoots)
 Sys.setlocale("LC_TIME", "C")
 
 # ==============================================================================
